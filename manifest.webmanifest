@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "AUTO PŘEHLED",
   "short_name": "Auto přehled",
   "description": "Tankování, servis, STK, pojištění a náklady na auto",
@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f3f5fb",
-  "theme_color": "#2f3fd0",
+  "theme_color": "#223a8f",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
